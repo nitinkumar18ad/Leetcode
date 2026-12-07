@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/nitinkumar18ad/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/nitinkumar18ad/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/nitinkumar18ad/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 ## Binary Search
 |  |
@@ -61,4 +62,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/nitinkumar18ad/Leetcode/tree/master/0567-permutation-in-string) |
+## Math
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/nitinkumar18ad/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
